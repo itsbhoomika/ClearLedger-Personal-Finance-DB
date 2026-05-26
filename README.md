@@ -95,4 +95,4 @@ SOURCE scripts/50_add_a_new_transaction.sql;
 
 ## Context
 
-Final project for the **Directed Design Project (DDP)**, Master of Science in Information Management (MSIM), University of Illinois Urbana-Champaign.
+Final project for the **Database Design Prototyping (DDP)**, Master of Science in Information Management (MSIM), University of Illinois Urbana-Champaign.
